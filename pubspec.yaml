@@ -1,0 +1,58 @@
+name: jovem_lagoa_app
+description: "Jovem+ Lagoa"
+publish_to: "none"
+version: 1.0.5+17
+
+environment:
+  sdk: ^3.5.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: 1.0.8
+  provider: 6.1.5+1
+  dio: 5.9.2
+  flutter_secure_storage: 10.0.0
+  url_launcher: 6.3.2
+  google_maps_flutter: 2.17.0
+  onesignal_flutter: 5.4.6
+  intl: 0.20.2
+  file_picker: 10.3.10
+  carousel_slider: 5.1.2
+  mobile_scanner: 7.2.0
+  flutter_native_splash: 2.4.7
+  flutter_html: 3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: 6.0.0
+  flutter_launcher_icons: 0.14.4
+  change_app_package_name: 1.5.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/app-bar-logo-colors.png
+    - assets/app-bar-logo-white.png
+    - assets/card-scheme.png
+    - assets/default-photo.jpg
+    - assets/achievements.png
+    - assets/achievements2.png
+    - assets/icons/
+    - assets/fonts/
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+
+flutter_native_splash:
+  background_image: assets/splash-bg.png
+  image: assets/splash-logo.png

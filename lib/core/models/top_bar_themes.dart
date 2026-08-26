@@ -1,0 +1,4 @@
+enum TopBarThemes {
+  colors,
+  white,
+}
