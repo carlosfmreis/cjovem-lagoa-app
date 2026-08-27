@@ -244,18 +244,16 @@
     },
     {
       "name": "json_annotation",
-      "version": "4.11.0",
+      "version": "4.12.0",
       "dependencies": [
         "meta"
       ]
     },
     {
       "name": "image",
-      "version": "4.8.0",
+      "version": "4.9.2",
       "dependencies": [
-        "archive",
-        "meta",
-        "xml"
+        "archive"
       ]
     },
     {
@@ -293,6 +291,11 @@
       ]
     },
     {
+      "name": "meta",
+      "version": "1.18.3",
+      "dependencies": []
+    },
+    {
       "name": "collection",
       "version": "1.19.1",
       "dependencies": []
@@ -307,6 +310,11 @@
         "matcher",
         "meta"
       ]
+    },
+    {
+      "name": "vector_math",
+      "version": "2.4.2",
+      "dependencies": []
     },
     {
       "name": "stack_trace",
@@ -418,7 +426,7 @@
     },
     {
       "name": "dbus",
-      "version": "0.7.12",
+      "version": "0.7.15",
       "dependencies": [
         "args",
         "ffi",
@@ -428,7 +436,7 @@
     },
     {
       "name": "cross_file",
-      "version": "0.3.5+2",
+      "version": "0.3.5+5",
       "dependencies": [
         "meta",
         "web"
@@ -448,14 +456,14 @@
     },
     {
       "name": "flutter_plugin_android_lifecycle",
-      "version": "2.0.34",
+      "version": "2.0.35",
       "dependencies": [
         "flutter"
       ]
     },
     {
       "name": "google_maps_flutter_web",
-      "version": "0.6.2",
+      "version": "0.6.3",
       "dependencies": [
         "collection",
         "flutter",
@@ -469,7 +477,7 @@
     },
     {
       "name": "google_maps_flutter_platform_interface",
-      "version": "2.15.0",
+      "version": "2.16.1",
       "dependencies": [
         "collection",
         "flutter",
@@ -479,7 +487,7 @@
     },
     {
       "name": "google_maps_flutter_ios",
-      "version": "2.18.1",
+      "version": "2.18.5",
       "dependencies": [
         "flutter",
         "google_maps_flutter_platform_interface",
@@ -488,11 +496,12 @@
     },
     {
       "name": "google_maps_flutter_android",
-      "version": "2.19.5",
+      "version": "2.19.12",
       "dependencies": [
         "flutter",
         "flutter_plugin_android_lifecycle",
         "google_maps_flutter_platform_interface",
+        "meta",
         "stream_transform"
       ]
     },
@@ -506,7 +515,7 @@
     },
     {
       "name": "url_launcher_web",
-      "version": "2.4.2",
+      "version": "2.4.3",
       "dependencies": [
         "flutter",
         "flutter_web_plugins",
@@ -548,9 +557,10 @@
     },
     {
       "name": "url_launcher_android",
-      "version": "6.3.29",
+      "version": "6.3.32",
       "dependencies": [
         "flutter",
+        "meta",
         "url_launcher_platform_interface"
       ]
     },
@@ -568,7 +578,7 @@
     },
     {
       "name": "flutter_secure_storage_web",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "dependencies": [
         "flutter",
         "flutter_secure_storage_platform_interface",
@@ -578,7 +588,7 @@
     },
     {
       "name": "flutter_secure_storage_platform_interface",
-      "version": "2.0.1",
+      "version": "2.0.3",
       "dependencies": [
         "flutter",
         "plugin_platform_interface"
@@ -586,7 +596,7 @@
     },
     {
       "name": "flutter_secure_storage_linux",
-      "version": "3.0.0",
+      "version": "3.0.2",
       "dependencies": [
         "flutter",
         "flutter_secure_storage_platform_interface"
@@ -602,7 +612,7 @@
     },
     {
       "name": "dio_web_adapter",
-      "version": "2.1.2",
+      "version": "2.2.1",
       "dependencies": [
         "dio",
         "http_parser",
@@ -675,7 +685,7 @@
     },
     {
       "name": "archive",
-      "version": "4.0.9",
+      "version": "4.2.0",
       "dependencies": [
         "path",
         "posix"
@@ -736,7 +746,7 @@
     },
     {
       "name": "sanitize_html",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "dependencies": [
         "html",
         "meta"
@@ -744,7 +754,7 @@
     },
     {
       "name": "google_maps",
-      "version": "8.2.0",
+      "version": "8.3.0",
       "dependencies": [
         "meta",
         "web"
@@ -752,7 +762,7 @@
     },
     {
       "name": "path_provider",
-      "version": "2.1.5",
+      "version": "2.1.6",
       "dependencies": [
         "flutter",
         "path_provider_android",
@@ -764,7 +774,7 @@
     },
     {
       "name": "posix",
-      "version": "6.5.0",
+      "version": "6.5.2",
       "dependencies": [
         "ffi",
         "meta",
@@ -773,7 +783,7 @@
     },
     {
       "name": "vm_service",
-      "version": "15.0.2",
+      "version": "15.3.0",
       "dependencies": []
     },
     {
@@ -788,7 +798,7 @@
     },
     {
       "name": "path_provider_platform_interface",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "dependencies": [
         "flutter",
         "platform",
@@ -797,7 +807,7 @@
     },
     {
       "name": "path_provider_linux",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "dependencies": [
         "ffi",
         "flutter",
@@ -818,9 +828,11 @@
     },
     {
       "name": "path_provider_android",
-      "version": "2.2.23",
+      "version": "2.3.1",
       "dependencies": [
         "flutter",
+        "jni",
+        "jni_flutter",
         "path_provider_platform_interface"
       ]
     },
@@ -839,15 +851,37 @@
     },
     {
       "name": "objective_c",
-      "version": "9.3.0",
+      "version": "9.5.0",
       "dependencies": [
         "code_assets",
         "collection",
         "ffi",
         "hooks",
         "logging",
-        "native_toolchain_c",
+        "meta",
         "pub_semver"
+      ]
+    },
+    {
+      "name": "jni_flutter",
+      "version": "1.0.2",
+      "dependencies": [
+        "flutter",
+        "jni"
+      ]
+    },
+    {
+      "name": "jni",
+      "version": "1.0.3",
+      "dependencies": [
+        "args",
+        "collection",
+        "ffi",
+        "jni_util",
+        "meta",
+        "package_config",
+        "path",
+        "plugin_platform_interface"
       ]
     },
     {
@@ -858,51 +892,52 @@
       ]
     },
     {
-      "name": "native_toolchain_c",
-      "version": "0.17.6",
-      "dependencies": [
-        "code_assets",
-        "glob",
-        "hooks",
-        "logging",
-        "meta",
-        "pub_semver"
-      ]
-    },
-    {
       "name": "logging",
       "version": "1.3.0",
       "dependencies": []
     },
     {
       "name": "hooks",
-      "version": "1.0.2",
+      "version": "2.0.2",
       "dependencies": [
         "collection",
         "crypto",
         "logging",
         "meta",
         "pub_semver",
+        "record_use",
         "yaml"
       ]
     },
     {
       "name": "code_assets",
-      "version": "1.0.0",
+      "version": "1.2.1",
       "dependencies": [
         "collection",
         "hooks"
       ]
     },
     {
-      "name": "glob",
-      "version": "2.1.3",
+      "name": "package_config",
+      "version": "3.0.0",
       "dependencies": [
-        "async",
+        "meta"
+      ]
+    },
+    {
+      "name": "jni_util",
+      "version": "1.0.0",
+      "dependencies": [
+        "path"
+      ]
+    },
+    {
+      "name": "record_use",
+      "version": "0.6.0",
+      "dependencies": [
         "collection",
-        "file",
-        "path",
-        "string_scanner"
+        "meta",
+        "pub_semver"
       ]
     },
     {
@@ -911,24 +946,6 @@
       "dependencies": [
         "typed_data"
       ]
-    },
-    {
-      "name": "file",
-      "version": "7.0.1",
-      "dependencies": [
-        "meta",
-        "path"
-      ]
-    },
-    {
-      "name": "meta",
-      "version": "1.19.0",
-      "dependencies": []
-    },
-    {
-      "name": "vector_math",
-      "version": "2.4.2",
-      "dependencies": []
     }
   ],
   "configVersion": 1
